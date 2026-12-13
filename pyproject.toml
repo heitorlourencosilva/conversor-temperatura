@@ -1,0 +1,13 @@
+[project]
+name = "conversor-temperatura"
+version = "0.1.0"
+requires-python = ">=3.8"
+
+[project.scripts]
+temp = "conversor.cli:main"
+
+[tool.setuptools]
+packages = ["conversor"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
